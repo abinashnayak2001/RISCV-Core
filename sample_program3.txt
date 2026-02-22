@@ -1,0 +1,9 @@
+ADDI $R1 $R0 000a 	// 8 R1 <--- 0+10=10
+JAL 28 			// 12 PC <--- 28 -> PC <--- 16
+ADD $R3 $R1 $R2 	// 16 R3 <--- R1+R2=10+50=60
+ADDI $R4 $R0 0028 	// 20 R4 <--- 0+40=40
+JMP 40 			// 24 PC <--- 40
+ADDI $R2 $R0 0032 	// 28 R2 <--- 0+50=50
+ADDI $R6 $R0 003c 	// 32 NOT EXECUTED
+ADDI $R7 $R0 0046 	// 36 NOT EXECUTED
+HLT 			// 40 Halt
